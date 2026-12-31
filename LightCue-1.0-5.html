@@ -1,0 +1,45 @@
+<style>
+  body { font: 13px -apple-system, sans-serif; line-height: 1.45; }
+  h2 { font-size: 15px; margin: 1.1em 0 0.3em; }
+  h3 { font-size: 13px; margin: 0.9em 0 0.2em; }
+  ul { margin: 0.2em 0 0.6em; padding-left: 1.3em; }
+  li { margin: 0.15em 0; }
+  kbd { font: 11px ui-monospace, monospace; border: 1px solid #8884; border-radius: 3px; padding: 0 3px; }
+  code { font: 11px ui-monospace, monospace; }
+  .note { color: #888; font-size: 12px; }
+</style>
+
+<h2>What's new in LightCue</h2>
+<p class="note">Everything since the first beta build. Thanks for testing! Send Matt anything odd you notice.</p>
+
+<h3>Faster cue editing</h3>
+<ul>
+  <li><b>Copy, cut and paste cues</b> (<kbd>⌘C</kbd> <kbd>⌘X</kbd> <kbd>⌘V</kbd>) in the timeline and cue list. <kbd>⌘V</kbd> pastes at the playhead and keeps the spacing between cues; <kbd>⌥⌘V</kbd> pastes at the cues' original times. Works between songs and between shows, and pastes into Numbers or Excel as a table.</li>
+  <li><b>Nudge selected cues</b> by one frame with <kbd>⌥←</kbd> / <kbd>⌥→</kbd>, or ten frames with <kbd>⌥⇧←</kbd> / <kbd>⌥⇧→</kbd>. A run of nudges undoes in one step.</li>
+  <li><b>Import cues from CSV</b> (File ▸ Import Cues from CSV…). Reads LightCue's own CSV export and most spreadsheets: it finds the time, cue number and note columns by their headers and accepts seconds, <code>m:ss.xx</code> or timecode. Choose to add to or replace the song's cues.</li>
+</ul>
+
+<h3>Running live shows</h3>
+<ul>
+  <li><b>Remote control</b> over OSC and MIDI (Settings ▸ Remote control, off by default). Fire GO, stop, standby next/previous, play, pause and mark from a console, Stream Deck, TouchOSC or foot pedal. OSC listens on port 53100; <b>MIDI Learn</b> assigns any note, CC or program change.</li>
+  <li>For safety, GO and standby only work in the Playback view, so a stray button can't start a song while you're editing.</li>
+  <li>Every remote command (and anything ignored, with the reason) appears in the Activity Log.</li>
+  <li><b>Help menu:</b> a Keyboard Shortcuts window (<kbd>⌘/</kbd>) listing every shortcut and OSC command.</li>
+</ul>
+
+<h3>Rehearsal tools</h3>
+<ul>
+  <li><b>Loop a section</b>: <kbd>I</kbd> and <kbd>O</kbd> set the loop in and out points, <kbd>⌥</kbd>-drag on the ruler sets both, <kbd>L</kbd> turns looping on and off. Loops are seamless, and with Live on, cues inside the loop fire again on every pass.</li>
+  <li><b>Practice speed</b> at 50%, 75% or 90% without changing pitch, from the transport bar or Transport ▸ Practice Speed. Marks still land at the right song time. Output to the console is held while slowed down and resumes at 100%.</li>
+</ul>
+
+<h3>Updates</h3>
+<ul>
+  <li>LightCue now <b>updates itself</b>. It checks once a day, and you can check any time with LightCue ▸ Check for Updates…. Turn automatic checks off in Settings ▸ Updates.</li>
+  <li>Builds are signed and notarized by Apple, so they open without a security warning.</li>
+</ul>
+
+<h3>Other changes</h3>
+<ul>
+  <li>Runs on macOS 14 Sonoma and later (Apple Silicon Macs).</li>
+</ul>
